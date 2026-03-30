@@ -106,14 +106,7 @@ http://localhost:3000
 
 
 
-## Future Improvements :
 
-- Integrate a database such as PostgreSQL or MongoDB for persistent quiz history
-- Add user authentication for personalized dashboards and secure sessions
-- Persist leaderboard data across deployments
-- Add quiz categories, filters, and difficulty-based game modes
-- Introduce admin controls for managing question sets
-- Add test coverage for API routes, utilities, and UI components
 
 ## Learnings :
 
