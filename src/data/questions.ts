@@ -1,0 +1,63 @@
+import type { QuizQuestion } from "@/types/quiz";
+
+export const questions: QuizQuestion[] = [
+    {
+        id: 1,
+        question: "What does the App Router in Next.js primarily use to define routes?",
+        options: ["Component props", "Folder structure", "GraphQL schema", "Redux actions"],
+        correctAnswer: "Folder structure",
+        category: "Next.js",
+        difficulty: "Easy",
+        explanation: "In the App Router, folders and special files define URLs, layouts, loading states, and routes.",
+    },
+    {
+        id: 2,
+        question: "Which hook is commonly used in client components to manage local state?",
+        options: ["useState", "useServer", "useFetch", "useStatic"],
+        correctAnswer: "useState",
+        category: "React",
+        difficulty: "Easy",
+        explanation: "useState is the standard React hook for local state in client components.",
+    },
+    {
+        id: 3,
+        question: "What file creates an API endpoint at /api/questions in the App Router?",
+        options: ["page.tsx", "layout.tsx", "route.ts", "loading.tsx"],
+        correctAnswer: "route.ts",
+        category: "Backend",
+        difficulty: "Medium",
+        explanation: "route.ts is the file convention for defining request handlers in the App Router.",
+    },
+    {
+        id: 4,
+        question: "Which utility-first CSS framework is being used in this quiz app?",
+        options: ["Bootstrap", "Bulma", "Tailwind CSS", "Foundation"],
+        correctAnswer: "Tailwind CSS",
+        category: "Styling",
+        difficulty: "Easy",
+        explanation: "Tailwind CSS provides utility classes that compose directly in markup.",
+    },
+    {
+        id: 5,
+        question: "What should happen when the timer reaches zero for a question in this app?",
+        options: ["The quiz restarts", "The answer is revealed forever", "The app moves to the next question", "The browser closes"],
+        correctAnswer: "The app moves to the next question",
+        category: "UX",
+        difficulty: "Medium",
+        explanation: "A timed quiz should keep moving by auto-submitting the question and advancing the flow.",
+    },
+    {
+        id: 6,
+        question: "Why is an API route useful for submitting quiz results?",
+        options: [
+            "It keeps the browser from rendering UI",
+            "It separates persistence logic from the client",
+            "It removes the need for TypeScript",
+            "It disables server-side rendering",
+        ],
+        correctAnswer: "It separates persistence logic from the client",
+        category: "Architecture",
+        difficulty: "Medium",
+        explanation: "Submitting results through an API route keeps data handling on the server side and makes the app more scalable.",
+    },
+];
