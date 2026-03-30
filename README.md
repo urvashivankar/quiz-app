@@ -4,11 +4,11 @@
   A professional full-stack quiz platform built with Next.js App Router, TypeScript, and Tailwind CSS, featuring a timed quiz experience, real-time progress tracking, result analytics, and a leaderboard-focused interface.
 </p>
 
-## About :dart:
+## About :
 
 `Quiz App` is a resume-ready full-stack project that delivers a focused and interactive quiz experience. The application presents one question at a time, tracks user progress, calculates final results, and displays leaderboard data through Next.js API routes and client-side state management with React hooks.
 
-## Features :sparkles:
+## Features :
 
 - Timed quiz flow with a per-question countdown for fast-paced interaction
 - One-question-at-a-time experience for better focus and usability
@@ -21,7 +21,7 @@
 - Client-side state management using React hooks
 - Modular code structure with reusable components and utility functions
 
-## Tech Stack :hammer_and_wrench:
+## Tech Stack :
 
 - `Next.js` with App Router
 - `TypeScript`
@@ -30,7 +30,7 @@
 - `Next.js API Routes`
 - `PostCSS`
 
-## Project Structure :file_folder:
+## Project Structure :
 
 ```bash
 quiz-app/
@@ -70,7 +70,7 @@ quiz-app/
 `-- tsconfig.json
 ```
 
-## How to Run Locally :rocket:
+## How to Run Locally :
 
 1. Clone the repository
 
@@ -97,30 +97,16 @@ npm run dev
 http://localhost:3000
 ```
 
-## Available API Routes :electric_plug:
+## Available API Routes :
 
 - `GET /api/questions` - Fetches quiz questions and timer configuration
 - `GET /api/leaderboard` - Returns leaderboard data
 - `POST /api/results` - Stores a submitted quiz attempt
 - `GET /api/results/[attemptId]` - Fetches a specific quiz attempt result
 
-## Screenshots :framed_picture:
 
-Add project screenshots here to make the repository more visually impressive.
 
-- `Home Page` - Add screenshot
-- `Quiz Page` - Add screenshot
-- `Result Page` - Add screenshot
-- `Leaderboard View` - Add screenshot
-
-Example:
-
-```md
-![Home Page](./screenshots/home.png)
-![Quiz Page](./screenshots/quiz.png)
-```
-
-## Future Improvements :pushpin:
+## Future Improvements :
 
 - Integrate a database such as PostgreSQL or MongoDB for persistent quiz history
 - Add user authentication for personalized dashboards and secure sessions
@@ -129,7 +115,7 @@ Example:
 - Introduce admin controls for managing question sets
 - Add test coverage for API routes, utilities, and UI components
 
-## Learnings :books:
+## Learnings :
 
 This project helped strengthen practical skills in:
 
